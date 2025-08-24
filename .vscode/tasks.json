@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar JavaFX",
+      "type": "shell",
+      "command": "javac",
+      "args": [
+        "--module-path",
+        "C:/javafx-sdk-21.0.3/lib",
+        "--add-modules",
+        "javafx.controls,javafx.fxml",
+        "-cp",
+        "lib/mysql-connector-j-9.3.0.jar",
+        "-d",
+        "bin",
+        "src/MainUI.java",
+        "src/db/DatabaseManager.java",
+        "src/model/Board.java",
+        "src/model/Coluna.java",
+        "src/model/Card.java",
+        "src/service/BoardService.java",
+        "src/service/CardService.java",
+        "src/App.java"
+      ],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Rodar JavaFX",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "--module-path",
+        "C:/javafx-sdk-21.0.2/lib",
+        "--add-modules",
+        "javafx.controls,javafx.fxml",
+        "-cp",
+        "bin;lib/mysql-connector-j-9.3.0.jar",
+        "MainUI"
+      ],
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
